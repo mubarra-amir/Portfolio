@@ -1,16 +1,29 @@
-# React + Vite
+# Mubarra Aamir — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+My personal developer portfolio — React + Vite, midnight theme.
 
-Currently, two official plugins are available:
+**Live:** https://mubarra-amir.github.io/Portfolio/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What is in it
 
-## React Compiler
+- AI chatbots, including the Odoo / ERP chatbot
+- Full-stack apps: Velvet Glow salon booking, StackTasks task board
+- Bloomtype — an interactive type-to-grow canvas garden
+- Skills, projects and contact sections
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the Oxlint configuration
+React 18, Vite, JavaScript, CSS Modules.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Build with `npm run build`. Deploys to GitHub Pages automatically on push to `main` via `.github/workflows/deploy.yml`.
+
+## Author
+
+**Mubarra Aamir** — AI/ML engineer and full-stack developer (React, Node.js, MongoDB, Express), Lahore, Pakistan.
